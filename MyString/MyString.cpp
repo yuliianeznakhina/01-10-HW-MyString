@@ -180,6 +180,27 @@ bool MyString::operator>(const char* s)
 	return false;
 }
 
+bool MyString::operator>=(MyString& obj)
+{
+	int a = strcmp(str, obj.str);
+	if (a >= 0)
+	{
+		return true;
+	}
+	return false;
+}
+
+bool MyString::operator>=(const char* s)
+{
+	int a = strcmp(str, s);
+	if (a >= 0)
+	{
+		return true;
+	}
+	return false;
+}
+
+
 bool MyString::operator<(MyString& obj)
 {
 	int a = strcmp(str, obj.str);
@@ -200,4 +221,22 @@ bool MyString::operator<(const char* s)
 	return false;
 }
 
+bool MyString::operator<=(MyString& obj)
+{
+	int a = strcmp(str, obj.str);
+	if (a <= 0)
+	{
+		return true;
+	}
+	return false;
+}
 
+bool MyString::operator<=(const char* s)
+{
+	int a = strcmp(str, s);
+	if (a <= 0)
+	{
+		return true;
+	}
+	return false;
+}

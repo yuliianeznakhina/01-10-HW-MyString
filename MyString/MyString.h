@@ -31,7 +31,11 @@ public:
 	bool operator!=(const char* s);
 	bool operator>(MyString& obj);
 	bool operator>(const char* s);
+	bool operator>=(MyString& obj);
+	bool operator>=(const char* s);
 	bool operator<(MyString& obj);
 	bool operator<(const char* s);
+	bool operator<=(MyString& obj);
+	bool operator<=(const char* s);
 };
 
