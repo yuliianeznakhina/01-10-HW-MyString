@@ -1,0 +1,37 @@
+#pragma once
+class MyString
+{
+	char* str;
+	int length;
+public:
+	MyString();
+	MyString(int size);
+	MyString(const char* s);
+	MyString(const MyString& obj);
+	MyString(MyString&& obj);
+	~MyString();
+	void Print();
+	void Input();
+	void MyStrcpy(MyString& obj);
+	bool MyStrStr(const char* st);
+	int  MyChr(char c);
+	int MyStrLen();
+	void MyStrCat(MyString& b);
+	void MyDelChr(char c);
+	int MyStrCmp(MyString& b);
+
+	//MyString operator+(MyString& obj);
+	//MyString operator+(char* str);
+	//MyString operator+(char c);
+	//MyString operator-(char* str);
+
+	bool operator==(MyString& obj);
+	bool operator==(const char* s);
+	bool operator!=(MyString& obj);
+	bool operator!=(const char* s);
+	bool operator>(MyString& obj);
+	bool operator>(const char* s);
+	bool operator<(MyString& obj);
+	bool operator<(const char* s);
+};
+
